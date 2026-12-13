@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<TabPane prefHeight="400.0" prefWidth="600.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="university.Controller">
+
+    <tabs>
+
+        <!-- PERMANENT RESOURCES TAB -->
+
+        <Tab text="Permanent Resources">
+            <content>
+                <AnchorPane>
+                    <children>
+                        <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+                            <top>
+                                <GridPane hgap="10.0" prefHeight="104.0" vgap="20.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints hgrow="SOMETIMES" prefWidth="227.0" />
+                                        <ColumnConstraints hgrow="SOMETIMES" prefWidth="128.0" />
+                                    </columnConstraints>
+
+                                    <rowConstraints>
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                    </rowConstraints>
+
+                                    <padding>
+                                        <Insets top="15.0" />
+                                    </padding>
+
+                                    <children>
+
+                                        <HBox>
+                                            <children>
+                                                <Label prefWidth="100.0" text="Resource ID" />
+                                                <TextField fx:id="txtID" prefWidth="161.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.rowIndex="1">
+                                            <children>
+                                                <Label prefWidth="85.0" text="Resource Name" />
+                                                <TextField fx:id="txtName" prefWidth="141.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.rowIndex="2">
+                                            <children>
+                                                <Label prefWidth="85.0" text="Category" />
+                                                <ComboBox fx:id="cmbCategory" prefWidth="146.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.columnIndex="1">
+                                            <children>
+                                                <Label prefWidth="71.0" text="Availability" />
+                                                <ComboBox fx:id="cmbAvail" prefWidth="150.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                            <children>
+                                                <Label prefWidth="69.0" text="Quantity" />
+                                                <TextField fx:id="txtQnt" />
+                                            </children>
+                                        </HBox>
+
+                                    </children>
+                                </GridPane>
+                            </top>
+
+                            <center>
+                                <TableView fx:id="tablePermanent" prefHeight="191.0" prefWidth="600.0">
+
+                                    <columns>
+                                        <TableColumn fx:id="colID" prefWidth="75.0" text="ID" />
+
+                                        <TableColumn fx:id="colName" prefWidth="75.0" text="Name" />
+
+                                        <TableColumn fx:id="colCat" prefWidth="75.0" text="Category" />
+
+                                        <TableColumn fx:id="colAvail" prefWidth="75.0" text="Availability" />
+
+                                        <TableColumn fx:id="colQnt" prefWidth="75.0" text="Quantity" />
+                                    </columns>
+
+                                </TableView>
+                            </center>
+
+                            <bottom>
+                                <HBox alignment="CENTER" prefHeight="64.0" spacing="12.0">
+
+                                    <padding>
+                                        <Insets top="10.0" />
+                                    </padding>
+
+                                    <children>
+                                        <Button fx:id="btnAdd" onAction="#handleAddPermanent" text="Add Resource" />
+
+                                        <Button fx:id="btnRemove" onAction="#handleRemovePermanent" text="Remove Selected" />
+
+                                        <Button fx:id="btnUpdate" onAction="#handleUpdatePermanent" text="Update Resource" />
+
+                                        <Button fx:id="btnClear" onAction="#clearPermanentFields" text="Clear Fields" />
+                                    </children>
+
+                                </HBox>
+                            </bottom>
+
+                        </BorderPane>
+                    </children>
+                </AnchorPane>
+            </content>
+        </Tab>
+
+
+        <!-- TEMPORARY RESOURCES TAB -->
+
+        <Tab text="Temporary Resources">
+            <content>
+                <AnchorPane>
+                    <children>
+                        <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+                            <top>
+                                <GridPane hgap="10.0" prefHeight="102.0" vgap="20.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints hgrow="SOMETIMES" prefWidth="227.0" />
+                                        <ColumnConstraints hgrow="SOMETIMES" prefWidth="128.0" />
+                                    </columnConstraints>
+
+                                    <rowConstraints>
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints prefHeight="30.0" vgrow="SOMETIMES" />
+                                    </rowConstraints>
+
+                                    <padding>
+                                        <Insets top="15.0" />
+                                    </padding>
+
+                                    <children>
+
+                                        <HBox>
+                                            <children>
+                                                <Label prefWidth="100.0" text="Resource ID" />
+                                                <TextField fx:id="txtTempId" prefWidth="161.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.rowIndex="1">
+                                            <children>
+                                                <Label prefWidth="85.0" text="Resource Name" />
+                                                <TextField fx:id="txtTempName" prefWidth="141.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.rowIndex="2">
+                                            <children>
+                                                <Label prefWidth="85.0" text="Category" />
+                                                <ComboBox fx:id="cmbTempCategory" prefWidth="146.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.columnIndex="1">
+                                            <children>
+                                                <Label prefWidth="71.0" text="Availability" />
+                                                <ComboBox fx:id="cmbTempAvail" prefWidth="150.0" />
+                                            </children>
+                                        </HBox>
+
+                                        <HBox GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                            <children>
+                                                <Label prefWidth="69.0" text="Quantity" />
+                                                <TextField fx:id="txtTempQnt" />
+                                            </children>
+                                        </HBox>
+
+                                    </children>
+                                </GridPane>
+                            </top>
+
+                            <center>
+                                <TableView fx:id="tableTemporary" prefHeight="201.0" prefWidth="600.0">
+
+                                    <columns>
+                                        <TableColumn fx:id="colTempID" prefWidth="75.0" text="ID" />
+
+                                        <TableColumn fx:id="colTempName" prefWidth="75.0" text="Name" />
+
+                                        <TableColumn fx:id="colTempCat" prefWidth="75.0" text="Category" />
+
+                                        <TableColumn fx:id="colTempAvail" prefWidth="75.0" text="Availability" />
+
+                                        <TableColumn fx:id="colTempQnt" prefWidth="75.0" text="Quantity" />
+                                    </columns>
+
+                                </TableView>
+                            </center>
+
+                            <bottom>
+                                <HBox alignment="CENTER" prefHeight="64.0" spacing="12.0">
+
+                                    <padding>
+                                        <Insets top="10.0" />
+                                    </padding>
+
+                                    <children>
+                                        <Button fx:id="btnTempAdd" onAction="#handleAddTemporary" text="Add Resource" />
+
+                                        <Button fx:id="btnTempRemove" onAction="#handleRemoveTemporary" text="Remove Selected" />
+
+                                        <Button fx:id="btnTempUpdate" onAction="#handleUpdateTemporary" text="Update Resource" />
+
+                                        <Button fx:id="btnTempClear" onAction="#clearTemporaryFields" text="Clear Fields" />
+                                    </children>
+
+                                </HBox>
+                            </bottom>
+
+                        </BorderPane>
+                    </children>
+                </AnchorPane>
+            </content>
+        </Tab>
+
+    </tabs>
+</TabPane>

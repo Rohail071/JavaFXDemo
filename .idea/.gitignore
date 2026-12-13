@@ -1,0 +1,20 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Markdown personal settings
+/markdown.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Compiled Java files
+*.class
+
+# Build folders
+bin/
+out/
+
+# Serialized runtime data
+*.dat
+
+# IntelliJ project files
+.idea/
+*.iml
